@@ -1,0 +1,107 @@
+# Candidatos do protocolo experimental v1.2, §4.1. Nenhuma capacidade foi validada.
+schema_version: 1
+models:
+  - model_id: M02
+    candidate_name: Qwen3.5 2B
+    family: Qwen3.5
+    parameters_nominal_billions: 2
+    parameters_total: null
+    parameters_active: null
+    modality_candidate: vision_language
+    modality_verified: null
+    provider_candidate: ollama
+    provider_effective: null
+    model_tag: null
+    digest_or_revision: null
+    source_reference: null
+    license: null
+    quantization_preferred: Q4_K_M
+    quantization_effective: null
+    visual_projector: null
+    variant: null
+    context_window_tokens: null
+    generation_limit_tokens: null
+    inference_settings: null
+    multimodal_compatibility: null
+    structured_output_compatibility: null
+    resolved_models_by_task: null
+    evidence_ref: null
+    experimental_status: candidate_pending_pilot
+  - model_id: M04
+    candidate_name: Qwen3.5 4B
+    family: Qwen3.5
+    parameters_nominal_billions: 4
+    parameters_total: null
+    parameters_active: null
+    modality_candidate: vision_language
+    modality_verified: null
+    provider_candidate: ollama
+    provider_effective: null
+    model_tag: null
+    digest_or_revision: null
+    source_reference: null
+    license: null
+    quantization_preferred: Q4_K_M
+    quantization_effective: null
+    visual_projector: null
+    variant: null
+    context_window_tokens: null
+    generation_limit_tokens: null
+    inference_settings: null
+    multimodal_compatibility: null
+    structured_output_compatibility: null
+    resolved_models_by_task: null
+    evidence_ref: null
+    experimental_status: candidate_pending_pilot
+  - model_id: M09
+    candidate_name: Qwen3.5 9B
+    family: Qwen3.5
+    parameters_nominal_billions: 9
+    parameters_total: null
+    parameters_active: null
+    modality_candidate: vision_language
+    modality_verified: null
+    provider_candidate: ollama
+    provider_effective: null
+    model_tag: null
+    digest_or_revision: null
+    source_reference: null
+    license: null
+    quantization_preferred: Q4_K_M
+    quantization_effective: null
+    visual_projector: null
+    variant: null
+    context_window_tokens: null
+    generation_limit_tokens: null
+    inference_settings: null
+    multimodal_compatibility: null
+    structured_output_compatibility: null
+    resolved_models_by_task: null
+    evidence_ref: null
+    experimental_status: candidate_pending_pilot
+  - model_id: N01
+    candidate_name: Configuração de nuvem do ADT
+    family: null
+    parameters_nominal_billions: null
+    parameters_total: null
+    parameters_active: null
+    modality_candidate: null
+    modality_verified: null
+    provider_candidate: null
+    provider_effective: null
+    model_tag: null
+    digest_or_revision: null
+    source_reference: null
+    license: null
+    quantization_preferred: null
+    quantization_effective: null
+    visual_projector: null
+    variant: null
+    context_window_tokens: null
+    generation_limit_tokens: null
+    inference_settings: null
+    multimodal_compatibility: null
+    structured_output_compatibility: null
+    resolved_models_by_task: null
+    evidence_ref: null
+    experimental_status: baseline_pending_definition_and_authorization

@@ -1,0 +1,83 @@
+# Template sem dados de execução. Preencha apenas com valores observados.
+# Métrica indisponível = null com motivo. Zero = valor observado.
+schema_version: 1
+run_id: null
+run_type: null # pilot ou official
+experiment_id: null # P0 ou E1–E4, conforme protocolo
+book_id: null
+pdf_sha256: null
+model_id: null
+hardware_id: null
+scenario_id: null # L-T, L-G, N-T ou N-G conforme aplicável
+repetition: null
+execution_order: null
+previous_run_id: null
+adt_revision: null
+adt_patches: []
+protocol_version: null
+protocol_revision: null
+effective_config:
+  path: null
+  sha256: null
+  resolved_providers_and_models_by_task: null
+  prompt_and_schema_revisions: null
+  input_artifacts_ref: null
+  context_window_tokens: null
+  requested_output_limit_tokens: null
+  effective_output_limit_tokens: null
+  response_mode_by_task: null
+  timeout_seconds_by_task: null
+  retry_policy: null
+  cache_policy: null
+  runtime_versions: null
+  local_routing_evidence_ref: null
+started_at: null # ISO 8601 com fuso
+ended_at: null
+duration_ms: null
+steps:
+  extract: {status: null, duration_ms: null}
+  sectioning: {status: null, duration_ms: null}
+  storyboard: {status: null, duration_ms: null}
+completed_steps: null
+failed_steps: null
+blocked_steps: null
+tokens:
+  input: null
+  output: null
+  measurement_scope: null
+resources:
+  peak_ram_bytes: null
+  peak_vram_bytes: null
+  baseline_ram_bytes: null
+  baseline_vram_bytes: null
+  sampling_interval_ms: null
+  measurement_method: null
+  offload: null
+  load_duration_ms: null
+  cold_or_warm: null
+attempts_total: null
+retries_total: null
+truncations_total: null
+timeouts_total: null
+pages:
+  expected_count: null
+  attempted_count: null
+  valid_count: null
+  skipped_count: null
+  skipped: null # lista observada de registros com page_id, motivo e evidência
+  page_section_mapping_ref: null
+status: null # complete, partial_skipped, failed ou blocked. Estados de fila no protocolo.
+status_reason: null
+failure_codes: []
+artifacts:
+  steps_log_path: null
+  calls_log_path: null
+  resource_samples_path: null
+  page_metrics_path: null
+  outputs_path: null
+  validation_report_path: null
+  artifact_inventory_ref: null
+  external: [] # registros com artifact_id, tipo, referência, sha256, tamanho e acesso
+unavailable_metrics: {} # caminho do campo -> motivo
+observations: null
+limitations: null

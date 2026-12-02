@@ -1,0 +1,59 @@
+# Arquivos temporários e locais de ferramentas
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
+*~
+
+# Dependências, ambientes e caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.cache/
+.ollama/
+coverage/
+*.tsbuildinfo
+
+# Credenciais e configurações locais privadas
+.env
+.env.*
+!.env.example
+!.env.*.example
+.npmrc.local
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+configs/local/
+
+# PDFs e dados privados. Uma exceção explícita exige permissão de distribuição.
+*.[pP][dD][fF]
+/datasets/local/
+/docs/references/private/
+
+# Pesos, caches de inferência e checkpoints
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+/models/weights/
+/models/cache/
+checkpoints/
+
+# Resultados volumosos ou privados em diretórios reservados
+/results/**/large/
+/results/**/private/
+/results/**/raw/
+/results/**/cache/
+*.log

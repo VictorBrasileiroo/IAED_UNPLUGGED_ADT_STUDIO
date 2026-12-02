@@ -1,0 +1,55 @@
+# Inventário preliminar. Relatos indiretos conforme o protocolo v1.2, §4.2.
+schema_version: 1
+machines:
+  - hardware_id: HW-01
+    inventory_status: pending_confirmation
+    reported:
+      gpu: GTX 1650
+      vram_gb: 4
+      ram_gb:
+        - source: experimental_protocol_v1_1
+          value: 8
+        - source: earlier_planning
+          value: 24
+    verified:
+      cpu: null
+      gpu: null
+      vram_bytes: null
+      ram_total_bytes: null
+      ram_available_bytes: null
+      os: null
+      os_version: null
+      gpu_driver_version: null
+      ollama_version: null
+      nodejs_version: null
+      pnpm_version: null
+      adt_revision: null
+      storage: null
+      power_profile: null
+      execution_settings: null
+    evidence_ref: null
+  - hardware_id: HW-02
+    inventory_status: pending_confirmation
+    reported:
+      gpu: RTX 4060
+      vram_gb: 8
+      ram_gb:
+        - source: experimental_protocol_v1_1
+          value: 16
+    verified:
+      cpu: null
+      gpu: null
+      vram_bytes: null
+      ram_total_bytes: null
+      ram_available_bytes: null
+      os: null
+      os_version: null
+      gpu_driver_version: null
+      ollama_version: null
+      nodejs_version: null
+      pnpm_version: null
+      adt_revision: null
+      storage: null
+      power_profile: null
+      execution_settings: null
+    evidence_ref: null
